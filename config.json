@@ -1,0 +1,27 @@
+{
+  "target": {
+    "host": "geo.hivebedrock.network",
+    "port": 19132
+  },
+  "listen": {
+    "host": "0.0.0.0",
+    "port": 19132
+  },
+  "auth": "offline",
+  "uiPort": 3000,
+  "commandPrefix": "/.",
+  "welcomeMessage": "Nexis proxy connected run /.cmds for help",
+  "ngrokAuthToken": "",
+  "microsoft": {
+    "accessToken": "",
+    "xuid": "",
+    "displayName": ""
+  },
+  "customCommands": [],
+  "toolbox": {
+    "killauraIntervalMs": 250,
+    "autoclickIntervalMs": 50,
+    "reach": 6,
+    "speedMultiplier": 1.0
+  }
+}
